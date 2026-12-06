@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    padding: 30px;
+}
+
+.todo-container {
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 18px;
+}
+
+.todo-list {
+    list-style-type: none;
+}
+
+.todo-list li {
+    display: flex;
+    align-items: center;
+    padding: 12px 35px;
+    font-size: 15px;
+    color: #222;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.todo-list li:nth-child(odd) {
+    background-color: #a5ccda;
+}
+
+.todo-list li:nth-child(even) {
+    background-color: #add8e6;
+}
+
+.todo-list li.checked {
+    background-color: #e2e2e2;
+}
+
+.todo-list li.checked .task-text {
+    text-decoration: line-through;
+}
+
+.checkbox {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border: 1.5px solid #222;
+    border-radius: 2px;
+    margin-right: 18px;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.todo-list li.checked .checkbox::after {
+    content: '';
+    position: absolute;
+    left: 4px;
+    top: -1px;
+    width: 4px;
+    height: 9px;
+    border: solid #111;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.close {
+    color: #a8201a;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 1;
+    margin-left: 22px;
+}
+
+.close:hover {
+    color: #ff0000;
+}
